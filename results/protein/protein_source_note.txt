@@ -1,0 +1,14 @@
+Protein differential abundance source:
+- EC_vs_NC (full): Table S4 (MOESM5), sheet EC_vs_NC
+- EC_vs_EU (fibrosis-related only): Table S8 (MOESM9)
+- EC_vs_NC (fibrosis subset): Table S8 (MOESM9)
+- EU_vs_NC: NOT AVAILABLE in either table
+- Per-sample protein abundance matrix: NOT AVAILABLE
+- Protein-level module scores: NOT COMPUTABLE
+- padj computed by BH correction on reported p-values within each table
+- \r\n characters stripped from column names after read_excel
+
+Counts:
+EC_vs_NC full: 7979 
+EC_vs_EU fibrosis: 517 
+EC_vs_NC fibrosis subset: 517 

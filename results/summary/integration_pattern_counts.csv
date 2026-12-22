@@ -1,0 +1,4 @@
+"contrast","n_overlap","concordant_up","concordant_down","RNA_up_protein_down","RNA_down_protein_up","RNA_only","Protein_only"
+"EC_vs_NC",7733,342,674,62,41,1422,2010
+"EC_vs_EU",511,7,5,0,0,76,73
+"EC_vs_NC_fibrosis",511,58,25,2,0,121,91

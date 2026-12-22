@@ -1,0 +1,3 @@
+RNA count matrix uses author sample labels (EU1S, EC1S, NC5P, ...), not GSM IDs.
+GEO lists 6 NC / 7 EU / 7 EC = 20 samples, matching the count matrix.
+Paper Cohort 1 text reports 6/6/10 — using GEO/count-matrix labels as primary source.

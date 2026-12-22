@@ -1,0 +1,4 @@
+Protein-level ECM module scores were not computed because no per-sample
+protein abundance matrix was available. Protein evidence is limited to
+group-level log2FC and p-values from Tables S4 and S8.
+ECM_index is therefore RNA-only.

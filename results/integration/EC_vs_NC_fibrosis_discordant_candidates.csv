@@ -1,0 +1,3 @@
+"gene_symbol","rna_log2FC","rna_padj","protein_log2FC","protein_padj","RNA_sig","Protein_sig","pattern","module"
+"TLE4",1.02864830166611,0.000599919033227614,-1.327282052,0.000947367567567568,TRUE,TRUE,"RNA_up_protein_down",NA
+"NFATC4",0.806875616255998,0.000710673517926153,-0.578812756,0.01224961,TRUE,TRUE,"RNA_up_protein_down",NA

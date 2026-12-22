@@ -1,0 +1,23 @@
+# Large raw data — do not commit
+data/rna/*.gz
+data/reference/*.xlsx
+data/protein/*.tsv
+
+# Intermediate / large results
+results/rna/normalized_counts.csv
+results/rna/vst_expression.csv
+results/rna/*_DEGs.csv
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*~

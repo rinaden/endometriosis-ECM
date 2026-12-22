@@ -1,0 +1,10 @@
+
+	Spearman's rank correlation rho
+
+data:  integrated$rna_log2FC and integrated$protein_log2FC
+S = 12323278, p-value < 2.2e-16
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.4458639 
+
